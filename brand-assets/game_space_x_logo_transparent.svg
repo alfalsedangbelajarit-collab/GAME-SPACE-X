@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <defs>
+    <linearGradient id="gsx-metal" x1="64" y1="96" x2="448" y2="416" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#353B48" />
+      <stop offset="48%" stop-color="#191D24" />
+      <stop offset="100%" stop-color="#0B0D12" />
+    </linearGradient>
+    <linearGradient id="gsx-metal-dark" x1="120" y1="140" x2="392" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E222B" />
+      <stop offset="100%" stop-color="#090B0E" />
+    </linearGradient>
+    <linearGradient id="gsx-neon-rim" x1="64" y1="112" x2="448" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFD452" />
+      <stop offset="45%" stop-color="#FF6A00" />
+      <stop offset="100%" stop-color="#FF2E2E" />
+    </linearGradient>
+    <linearGradient id="gsx-x-core" x1="172" y1="168" x2="340" y2="336" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFE066" />
+      <stop offset="50%" stop-color="#FF6A00" />
+      <stop offset="100%" stop-color="#FF2E2E" />
+    </linearGradient>
+    <filter id="gsx-glow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="0" stdDeviation="8" flood-color="#FF6A00" flood-opacity="0.55" />
+    </filter>
+  </defs>
+
+  <!-- Armored Controller Silhouette -->
+  <path
+    d="M150 118 L218 118 L256 148 L294 118 L362 118 L434 176 L456 354 L388 408 L322 342 L190 342 L124 408 L56 354 L78 176 Z"
+    fill="url(#gsx-metal)"
+    stroke="url(#gsx-neon-rim)"
+    stroke-width="10"
+    stroke-linejoin="miter"
+  />
+
+  <!-- Left & Right Grip Plates -->
+  <path
+    d="M92 198 L152 198 L136 334 L76 320 Z"
+    fill="url(#gsx-metal-dark)"
+    stroke="#FF6A00"
+    stroke-width="5"
+  />
+  <path
+    d="M420 198 L360 198 L376 334 L436 320 Z"
+    fill="url(#gsx-metal-dark)"
+    stroke="#FF6A00"
+    stroke-width="5"
+  />
+
+  <!-- Shoulder Bevel Highlight -->
+  <path
+    d="M160 132 L212 132 L256 166 L300 132 L352 132"
+    stroke="#FFD452"
+    stroke-width="5"
+    stroke-linecap="square"
+  />
+
+  <!-- Central Neon X Core -->
+  <path
+    d="M180 174 L224 174 L256 218 L288 174 L332 174 L282 246 L338 322 L292 322 L256 272 L220 322 L174 322 L230 246 Z"
+    fill="url(#gsx-x-core)"
+    stroke="#FFE58F"
+    stroke-width="4"
+    filter="url(#gsx-glow)"
+  />
+</svg>

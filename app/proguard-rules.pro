@@ -1,0 +1,2 @@
+-keep class com.fall.gamespacex.data.local.** { *; }
+-dontwarn androidx.room.**

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer Controller Armored Chassis -->
+    <path
+        android:pathData="M34,30 L46,30 L54,36 L62,30 L74,30 L85,41 L88,69 L77,78 L66,68 L42,68 L31,78 L20,69 L23,41 Z"
+        android:strokeWidth="2.4"
+        android:strokeLineJoin="miter">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="20"
+                android:startY="30"
+                android:endX="88"
+                android:endY="78"
+                android:type="linear">
+                <item android:offset="0" android:color="#FF2E333E" />
+                <item android:offset="0.5" android:color="#FF181B22" />
+                <item android:offset="1" android:color="#FF0D0F14" />
+            </gradient>
+        </aapt:attr>
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="20"
+                android:startY="30"
+                android:endX="88"
+                android:endY="78"
+                android:type="linear">
+                <item android:offset="0" android:color="#FFFFB800" />
+                <item android:offset="0.5" android:color="#FFFF6A00" />
+                <item android:offset="1" android:color="#FFFF2E2E" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Left Grip Armor Accent -->
+    <path
+        android:pathData="M24,44 L34,44 L31,67 L22,64 Z"
+        android:fillColor="#FF121419"
+        android:strokeColor="#FFFF6A00"
+        android:strokeWidth="1.2" />
+
+    <!-- Right Grip Armor Accent -->
+    <path
+        android:pathData="M84,44 L74,44 L77,67 L86,64 Z"
+        android:fillColor="#FF121419"
+        android:strokeColor="#FFFF6A00"
+        android:strokeWidth="1.2" />
+
+    <!-- Central Geometric X Core -->
+    <path
+        android:pathData="M41,38 L48,38 L54,46 L60,38 L67,38 L58,50 L68,63 L60,63 L54,54 L48,63 L40,63 L50,50 Z"
+        android:strokeWidth="1.8"
+        android:strokeColor="#FFFFD452">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="40"
+                android:startY="38"
+                android:endX="68"
+                android:endY="63"
+                android:type="linear">
+                <item android:offset="0" android:color="#FFFFB800" />
+                <item android:offset="0.55" android:color="#FFFF6A00" />
+                <item android:offset="1" android:color="#FFFF2E2E" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>

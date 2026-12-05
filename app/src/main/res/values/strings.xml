@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GAME SPACE X</string>
+    <string name="developer_credit">Developed by FALL</string>
+
+    <!-- Navigation -->
+    <string name="nav_library">Library</string>
+    <string name="nav_booster">Booster</string>
+    <string name="nav_monitor">Monitor</string>
+    <string name="nav_stats">Stats</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Library -->
+    <string name="library_title">Game Library</string>
+    <string name="scan_games">Scan Games</string>
+    <string name="add_game">Add App</string>
+    <string name="search_games_hint">Search installed games…</string>
+    <string name="favorites_only">Favorites</string>
+    <string name="launch_game">Launch</string>
+    <string name="remove_game">Remove</string>
+    <string name="empty_library_title">No games found in library</string>
+    <string name="empty_library_desc">Tap Scan Games to detect installed Android games automatically or add any app manually.</string>
+    <string name="select_app_to_add">Select App to Add</string>
+    <string name="close">Close</string>
+
+    <!-- Categories -->
+    <string name="cat_all">All</string>
+    <string name="cat_moba">MOBA</string>
+    <string name="cat_battle_royale">Battle Royale</string>
+    <string name="cat_action_rpg">Action RPG</string>
+    <string name="cat_fps">FPS</string>
+    <string name="cat_sandbox">Sandbox</string>
+    <string name="cat_racing">Racing</string>
+    <string name="cat_other">Other</string>
+
+    <!-- Booster & Profiles -->
+    <string name="booster_title">Performance Booster</string>
+    <string name="one_tap_boost">One-Tap Boost</string>
+    <string name="boosting">Optimizing System…</string>
+    <string name="boost_complete">System Prepared</string>
+    <string name="boost_honest_note">Applies official Android GameManager hints, trims app memory cache, activates Do Not Disturb (if permitted), and sets profile display/audio levels.</string>
+
+    <string name="profile_power_saving">Power Saving</string>
+    <string name="profile_power_saving_desc">Battery mode · 50% brightness · 60Hz target</string>
+    <string name="profile_balanced">Balanced</string>
+    <string name="profile_balanced_desc">Standard mode · 70% brightness · Auto DND optional</string>
+    <string name="profile_performance">Performance</string>
+    <string name="profile_performance_desc">Performance hint · 85% brightness · DND active</string>
+    <string name="profile_ultra">Ultra Gaming</string>
+    <string name="profile_ultra_desc">Max GameManager hint · 100% brightness · DND locked</string>
+
+    <!-- Quick Controls -->
+    <string name="quick_controls">Hardware &amp; Overlay Controls</string>
+    <string name="dnd_control">Do Not Disturb</string>
+    <string name="dnd_granted">Policy access granted</string>
+    <string name="dnd_permission_needed">Tap to grant Notification Policy access</string>
+    <string name="brightness_control">Screen Brightness</string>
+    <string name="write_settings_needed">Tap to grant Modify System Settings permission</string>
+    <string name="volume_control">Media Volume</string>
+    <string name="floating_panel_toggle">Floating Gaming Panel</string>
+    <string name="overlay_permission_needed">Tap to grant Display Over Other Apps permission</string>
+    <string name="take_screenshot">Capture Screenshot</string>
+    <string name="record_screen">Screen Recorder</string>
+    <string name="stop_recording">Stop Recording</string>
+
+    <!-- Monitor -->
+    <string name="monitor_title">System &amp; Network Monitor</string>
+    <string name="ram_usage">RAM Memory</string>
+    <string name="cpu_thermal">CPU &amp; Thermal</string>
+    <string name="fps_display">Display &amp; Choreographer FPS</string>
+    <string name="battery_status">Battery Telemetry</string>
+    <string name="network_monitor">Network Throughput</string>
+    <string name="ping_test">Run Socket RTT Ping</string>
+    <string name="ping_measuring">Measuring RTT…</string>
+    <string name="thermal_restricted">CPU clock restricted by Android SELinux; showing Thermal API</string>
+
+    <!-- Stats -->
+    <string name="stats_title">Game Statistics</string>
+    <string name="total_playtime">Total Playtime</string>
+    <string name="total_sessions">Total Sessions</string>
+    <string name="recent_sessions">Recent Sessions</string>
+    <string name="no_stats_yet">No recorded gaming sessions yet. Launch a game from Library to begin tracking.</string>
+    <string name="clear_stats">Clear History</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="language_label">App Language</string>
+    <string name="lang_en">English</string>
+    <string name="lang_id">Bahasa Indonesia</string>
+    <string name="auto_boost_launch">Auto-Boost on Game Launch</string>
+    <string name="auto_dnd_launch">Auto-Enable DND on Launch</string>
+    <string name="overlay_opacity">Floating Panel Opacity</string>
+    <string name="ping_host_label">Ping Target Host</string>
+    <string name="permissions_center">Android Permissions</string>
+    <string name="about_brand">GAME SPACE X · Built by FALL with Kotlin, Jetpack Compose, Material 3, Room &amp; DataStore.</string>
+
+    <!-- Notifications -->
+    <string name="channel_overlay_name">Floating Gaming Panel</string>
+    <string name="channel_capture_name">Screen Capture &amp; Recording</string>
+    <string name="overlay_notification_title">GAME SPACE X Active</string>
+    <string name="overlay_notification_desc">Floating gaming HUD is running</string>
+</resources>

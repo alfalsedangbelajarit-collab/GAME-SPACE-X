@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GAME SPACE X</string>
+    <string name="developer_credit">Dikembangkan oleh FALL</string>
+
+    <!-- Navigasi -->
+    <string name="nav_library">Pustaka</string>
+    <string name="nav_booster">Booster</string>
+    <string name="nav_monitor">Monitor</string>
+    <string name="nav_stats">Statistik</string>
+    <string name="nav_settings">Setelan</string>
+
+    <!-- Pustaka Game -->
+    <string name="library_title">Pustaka Game</string>
+    <string name="scan_games">Pindai Game</string>
+    <string name="add_game">Tambah App</string>
+    <string name="search_games_hint">Cari game terinstal…</string>
+    <string name="favorites_only">Favorit</string>
+    <string name="launch_game">Mainkan</string>
+    <string name="remove_game">Hapus</string>
+    <string name="empty_library_title">Belum ada game di pustaka</string>
+    <string name="empty_library_desc">Tekan Pindai Game untuk mendeteksi game Android terinstal otomatis atau tambah aplikasi secara manual.</string>
+    <string name="select_app_to_add">Pilih Aplikasi untuk Ditambahkan</string>
+    <string name="close">Tutup</string>
+
+    <!-- Kategori -->
+    <string name="cat_all">Semua</string>
+    <string name="cat_moba">MOBA</string>
+    <string name="cat_battle_royale">Battle Royale</string>
+    <string name="cat_action_rpg">Action RPG</string>
+    <string name="cat_fps">FPS</string>
+    <string name="cat_sandbox">Sandbox</string>
+    <string name="cat_racing">Balap</string>
+    <string name="cat_other">Lainnya</string>
+
+    <!-- Booster & Profil -->
+    <string name="booster_title">Booster Performa</string>
+    <string name="one_tap_boost">Boost Sekali Ketuk</string>
+    <string name="boosting">Mengoptimalkan Sistem…</string>
+    <string name="boost_complete">Sistem Siap</string>
+    <string name="boost_honest_note">Menerapkan API GameManager resmi Android, membersihkan cache memori aplikasi, mengaktifkan Jangan Ganggu (jika diizinkan), serta mengatur kecerahan dan volume profil.</string>
+
+    <string name="profile_power_saving">Hemat Daya</string>
+    <string name="profile_power_saving_desc">Mode baterai · Kecerahan 50% · Target 60Hz</string>
+    <string name="profile_balanced">Seimbang</string>
+    <string name="profile_balanced_desc">Mode standar · Kecerahan 70% · DND opsional</string>
+    <string name="profile_performance">Performa</string>
+    <string name="profile_performance_desc">Mode performa · Kecerahan 85% · DND aktif</string>
+    <string name="profile_ultra">Ultra Gaming</string>
+    <string name="profile_ultra_desc">Hint GameManager maks · Kecerahan 100% · DND terkunci</string>
+
+    <!-- Kontrol Cepat -->
+    <string name="quick_controls">Kontrol Perangkat &amp; Panel</string>
+    <string name="dnd_control">Jangan Ganggu (DND)</string>
+    <string name="dnd_granted">Izin kebijakan notifikasi aktif</string>
+    <string name="dnd_permission_needed">Ketuk untuk izinkan akses Kebijakan Jangan Ganggu</string>
+    <string name="brightness_control">Kecerahan Layar</string>
+    <string name="write_settings_needed">Ketuk untuk izinkan ubah Setelan Sistem</string>
+    <string name="volume_control">Volume Media</string>
+    <string name="floating_panel_toggle">Panel Gaming Mengambang</string>
+    <string name="overlay_permission_needed">Ketuk untuk izinkan Tampil di Atas Aplikasi Lain</string>
+    <string name="take_screenshot">Ambil Screenshot</string>
+    <string name="record_screen">Rekam Layar</string>
+    <string name="stop_recording">Hentikan Rekaman</string>
+
+    <!-- Monitor -->
+    <string name="monitor_title">Monitor Sistem &amp; Jaringan</string>
+    <string name="ram_usage">Memori RAM</string>
+    <string name="cpu_thermal">CPU &amp; Suhu Termal</string>
+    <string name="fps_display">Layar &amp; Choreographer FPS</string>
+    <string name="battery_status">Telemetri Baterai</string>
+    <string name="network_monitor">Kecepatan Jaringan</string>
+    <string name="ping_test">Uji Ping Socket RTT</string>
+    <string name="ping_measuring">Mengukur RTT…</string>
+    <string name="thermal_restricted">Frekuensi CPU dibatasi SELinux Android; menampilkan API Termal resmi</string>
+
+    <!-- Statistik -->
+    <string name="stats_title">Statistik Bermain</string>
+    <string name="total_playtime">Total Waktu Main</string>
+    <string name="total_sessions">Total Sesi</string>
+    <string name="recent_sessions">Riwayat Sesi</string>
+    <string name="no_stats_yet">Belum ada riwayat sesi bermain. Jalankan game dari Pustaka untuk mulai mencatat.</string>
+    <string name="clear_stats">Hapus Riwayat</string>
+
+    <!-- Setelan -->
+    <string name="settings_title">Pengaturan</string>
+    <string name="language_label">Bahasa Aplikasi</string>
+    <string name="lang_en">English</string>
+    <string name="lang_id">Bahasa Indonesia</string>
+    <string name="auto_boost_launch">Auto-Boost Saat Buka Game</string>
+    <string name="auto_dnd_launch">Auto-Aktifkan DND Saat Main</string>
+    <string name="overlay_opacity">Transparansi Panel Mengambang</string>
+    <string name="ping_host_label">Server Target Ping</string>
+    <string name="permissions_center">Izin Sistem Android</string>
+    <string name="about_brand">GAME SPACE X · Dibuat oleh FALL menggunakan Kotlin, Jetpack Compose, Material 3, Room &amp; DataStore.</string>
+
+    <!-- Notifikasi -->
+    <string name="channel_overlay_name">Panel Gaming Mengambang</string>
+    <string name="channel_capture_name">Tangkapan &amp; Rekaman Layar</string>
+    <string name="overlay_notification_title">GAME SPACE X Aktif</string>
+    <string name="overlay_notification_desc">HUD gaming mengambang sedang berjalan</string>
+</resources>
